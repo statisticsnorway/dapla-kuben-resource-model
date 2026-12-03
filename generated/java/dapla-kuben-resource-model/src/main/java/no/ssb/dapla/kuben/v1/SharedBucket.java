@@ -36,7 +36,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   SharedBucket.JSON_PROPERTY_TYPE,
   SharedBucket.JSON_PROPERTY_SHARED_WITH
 })
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2025-05-28T08:21:27.116798792Z[Etc/UTC]", comments = "Generator version: 7.12.0")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T13:51:14.469025317Z[Etc/UTC]", comments = "Generator version: 7.12.0")
 public class SharedBucket {
   public static final String JSON_PROPERTY_NAME = "name";
   @jakarta.annotation.Nonnull
