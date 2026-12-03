@@ -162,8 +162,8 @@ public class TeamInfoSpec implements Serializable
     public int hashCode() {
         int result = 1;
         result = ((result* 31)+((this.statisticalProducts == null)? 0 :this.statisticalProducts.hashCode()));
-        result = ((result* 31)+((this.sourceDataClassification == null)? 0 :this.sourceDataClassification.hashCode()));
         result = ((result* 31)+((this.dpiaLinks == null)? 0 :this.dpiaLinks.hashCode()));
+        result = ((result* 31)+((this.sourceDataClassification == null)? 0 :this.sourceDataClassification.hashCode()));
         return result;
     }
 
@@ -176,7 +176,7 @@ public class TeamInfoSpec implements Serializable
             return false;
         }
         TeamInfoSpec rhs = ((TeamInfoSpec) other);
-        return ((((this.statisticalProducts == rhs.statisticalProducts)||((this.statisticalProducts!= null)&&this.statisticalProducts.equals(rhs.statisticalProducts)))&&((this.sourceDataClassification == rhs.sourceDataClassification)||((this.sourceDataClassification!= null)&&this.sourceDataClassification.equals(rhs.sourceDataClassification))))&&((this.dpiaLinks == rhs.dpiaLinks)||((this.dpiaLinks!= null)&&this.dpiaLinks.equals(rhs.dpiaLinks))));
+        return ((((this.statisticalProducts == rhs.statisticalProducts)||((this.statisticalProducts!= null)&&this.statisticalProducts.equals(rhs.statisticalProducts)))&&((this.dpiaLinks == rhs.dpiaLinks)||((this.dpiaLinks!= null)&&this.dpiaLinks.equals(rhs.dpiaLinks))))&&((this.sourceDataClassification == rhs.sourceDataClassification)||((this.sourceDataClassification!= null)&&this.sourceDataClassification.equals(rhs.sourceDataClassification))));
     }
 
     public static class TeamInfoSpecBuilder

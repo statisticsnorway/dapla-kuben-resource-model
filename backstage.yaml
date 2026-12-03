@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: kuben-resource-model
+  title: Dapla Kuben Resource Model
+  description: |
+    JSON Schema data model for Dapla Kuben resources, with generated Java packages
+  tags:
+    - java
+    - json-schema
+  annotations:
+    github.com/project-slug: statisticsnorway/dapla-kuben-resource-model
+spec:
+  type: library
+  owner: dapla-skyinfra-developers
+  lifecycle: production
+  system: kuben
